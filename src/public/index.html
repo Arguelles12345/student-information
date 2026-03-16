@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>💖 Student Information System</h1>
+
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="Search student...">
+    <button onclick="addStudent()">+ Add Student</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Year</th>
+        <th>Email</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="table"></tbody>
+  </table>
+  <div id="profileCard" class="profile-card">
+  <div class="card-content">
+    <span class="close" onclick="closeProfile()">×</span>
+
+    <img id="profilePhoto" class="profile-photo" />
+
+    <h2 id="profileName"></h2>
+
+    <p><b>Course:</b> <span id="profileCourse"></span></p>
+    <p><b>Year:</b> <span id="profileYear"></span></p>
+    <p><b>Email:</b> <span id="profileEmail"></span></p>
+  </div>
+</div>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
